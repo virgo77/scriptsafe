@@ -72,7 +72,7 @@ table { padding-top: 35px; }
 
 /* Misc */
 hr { border: 0; border-top: 1px solid #eeeeee; }
-.bolded, #pop_options { font-weight: bold; }
+.bolded, #pop_options, #pop_log { font-weight: bold; }
 
 /* Boxes */
 .box:hover, .fphead {
